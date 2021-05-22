@@ -6,6 +6,8 @@
 
 # MIDI Tutorial
 
+[Overview](https://github.com/charlies-world/ComPoYse/wiki/MIDI-Overview)
+
 [Notes](https://github.com/charlies-world/ComPoYse/wiki/Notes)
 
 [Measures](https://github.com/charlies-world/ComPoYse/wiki/Measures)
