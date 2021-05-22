@@ -1,1 +1,3 @@
-Welcome to the ComPoYse wiki!
+Welcome to the comPoYse wiki!
+
+Look in the sidebar to find the page you need.
