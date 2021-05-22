@@ -1,7 +1,5 @@
 # MIDI Tutorial
 
-***
-
 [Notes](https://github.com/charlies-world/ComPoYse/wiki/Notes)
 
 [Measures](https://github.com/charlies-world/ComPoYse/wiki/Measures)
