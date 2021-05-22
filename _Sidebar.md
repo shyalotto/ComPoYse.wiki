@@ -1,4 +1,4 @@
-**MIDI Tutorial**
+# MIDI Tutorial
 
 ***
 
@@ -11,3 +11,5 @@
 [Sections](https://github.com/charlies-world/ComPoYse/wiki/Sections)
 
 [Compositions](https://github.com/charlies-world/ComPoYse/wiki/Compositions)
+
+[MIDI Code Examples](https://github.com/charlies-world/ComPoYse/wiki/MIDI-Code-Examples)
