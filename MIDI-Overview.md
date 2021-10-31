@@ -1,1 +1,1 @@
-Initial creation
+comPoYse can represent entire musical compositions as objects in memory, then write that data as a MIDI file for you to use, such as a putting it into a DAW. comPoYse does not do any composing on its own, it is intended to be used as a tool to represent and write the compositions you create with your own code. Keep reading [the tutorial](https://github.com/charlies-world/ComPoYse/wiki/Notes) to understand how to use it.
