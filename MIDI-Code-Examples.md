@@ -79,6 +79,7 @@ voice.add_measure(measure_five)
 
 section = Section()
 section.add_voice(voice)
+section.set_quarter_note_bpm(140)
 
 composition = Composition()
 composition.add_section(section)
