@@ -37,4 +37,4 @@ print(voice_two.get_name()) # that really quirky sound
 # Moving On
 Now we know how to make `Note`s, how to group `Note`s into `Measures`, and how to group `Measures` into a `Voice`. In the next section, we will be - you guessed it - grouping `Voice`s together into one unit: a `Section`.
 
-[Next section - Sections](https://github.com/charlies-world/ComPoYse/wiki/7.-Sections)
+[Next section - Sections](https://github.com/charlies-world/ComPoYse/wiki/Sections)
