@@ -1,0 +1,5 @@
+This library is intended to be easy and intuitive to use, with a small set of features but wide applications for generative music composition. With it you can either create complete compositions represented as MIDI data, or play audio files (.wav) in different ways for a live setting. 
+
+It is designed to be usable no matter your level of programming or musical knowledge, but I assume that the user is comfortable with both Python, object oriented structures, and music notation when designing features and writing tutorials.
+
+Check out the tutorial for MIDI composition [here](https://github.com/charlies-world/ComPoYse/wiki/MIDI-Overview). Look at the tutorial for audio file composition [here](https://github.com/charlies-world/ComPoYse/wiki/Audio-File-Tutorial). You can also view my other repositories for more usage examples.
