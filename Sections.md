@@ -43,4 +43,4 @@ and now when writing to a MIDI file comPoYse will compute the length of every no
 # Moving On
 We've come a long from just making just a `Note`, and now we're on to our last level of abstraction - with a `Composition`. 
 
-[Next section - Compositions](https://github.com/charlies-world/ComPoYse/wiki/8.-Compositions)
+[Next section - Compositions](https://github.com/charlies-world/ComPoYse/wiki/Compositions)
