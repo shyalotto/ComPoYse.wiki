@@ -4,6 +4,8 @@
 
 [Installation](https://github.com/charlies-world/ComPoYse/wiki/Installation)
 
+[Planned Features](https://github.com/charlies-world/ComPoYse/wiki/Planned-Features)
+
 # MIDI Tutorial
 
 [Overview](https://github.com/charlies-world/ComPoYse/wiki/MIDI-Overview)
