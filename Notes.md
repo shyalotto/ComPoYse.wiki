@@ -108,4 +108,4 @@ Also know that if the program attempts to set any of these values outside of the
 # Moving On
 So now we know how to make some pitches! Next we will start to look at how we can group our notes together in ways that make sense to make working with them easier - and the first way we'll do that is by creating a `Measure`.
 
-[Next section - Measures](https://github.com/charlies-world/ComPoYse/wiki/5.-Measures)
+[Next section - Measures](https://github.com/charlies-world/ComPoYse/wiki/Measures)
