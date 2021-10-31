@@ -37,5 +37,5 @@ The MIDI file will be written in the same directory as your program.
 # Wrapping Up
 Now we know how to take our piece from a `Note` to a `Composition`, and now we can start using these structures in the context of a generative piece of music, or whatever else you might want to use these for.
 
-If you keep reading, you'll be able to see some more specific and complex code examples utilizing comPoYse. If you check out my other repositories, you'll be able to find entire projects utilizing comPoYse. Be sure to check out the [MIDIUtility](https://github.com/charlies-world/ComPoYse/blob/main/compoyse/midi/MIDIUtility.py) class which includes some common functions for using comPoYse.
+If you keep reading, you'll be able to see [some more specific and complex code examples utilizing comPoYse](https://github.com/charlies-world/ComPoYse/wiki/MIDI-Code-Examples). If you check out my other repositories, you'll be able to find entire projects utilizing comPoYse. Be sure to check out the [MIDIUtility](https://github.com/charlies-world/ComPoYse/blob/main/compoyse/midi/MIDIUtility.py) class which includes some common functions for using comPoYse.
 
