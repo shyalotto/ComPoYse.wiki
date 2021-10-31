@@ -1,4 +1,4 @@
-Here you will find specific code examples to see how you might use comPoYse to create something on a larger scale. Also check out my other repositories for my examples.
+Here you will find specific code examples to see how you might use comPoYse to create something on a larger scale. Also check out my other repositories for more examples.
 
 # Generating a short passage of quarter and eighth notes from a scale
 ```
