@@ -1,4 +1,4 @@
-The pattern should be familiar by now - `Note`s into `Measure`s into `Voice`s, and now, `Voice`s into `Section`s. This next step is exciting because we go from the monophonic lines all of the previous objects gave us, to being able to have multiple musical parts sound at the same time!
+The pattern should be familiar by now - `Note`s into `Measure`s into `Voice`s, and now, `Voice`s into `Section`s. This next step is exciting because we go from the monophonic lines all of the previous structures gave us, to being able to have multiple musical parts sound at the same time.
 
 # Adding `Voice`s to a `Section`
 Again, nothing new here:
@@ -38,9 +38,9 @@ It is also at this level that we will set the tempo:
 ```
 section.set_quarter_note_bpm(120)
 ```
-and now when writing to a MIDI file comPoYse will compute the length of every note in seconds so that they can be written to the file for you! Using different `Section`s is also how you are able to create tempo changes.
+and now when writing to a MIDI file comPoYse will compute the length of every note in seconds for you so that they can be written to the file. Using different `Section`s is also how you are able to create tempo changes.
 
 # Moving On
-We've come a long from just making a simple `Note`, and now we're on to our last level of abstraction - with a `Composition`. 
+We've come a long from just making just a `Note`, and now we're on to our last level of abstraction - with a `Composition`. 
 
 [Next section - Compositions](https://github.com/charlies-world/ComPoYse/wiki/8.-Compositions)
