@@ -16,7 +16,7 @@ voice.add_measure(measure_one)
 voice.add_measure(measure_two)
 voice.add_measure(measure_three)
 ```
-easy! And in the same way as `Note`s in `Measure`s, the `Measure`s will be written in the order they were added to the `Voice`.
+And in the same way as `Note`s in `Measure`s, the `Measure`s will be written in the order they were added to the `Voice`.
 
 # Other Functions
 Again we see parallels to the additional functions in a `Measure`. Using the `Voice` we made above:
