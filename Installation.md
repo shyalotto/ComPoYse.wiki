@@ -6,3 +6,8 @@ pretty_midi
 pyaudio
 pydub
 ```
+if you get an error installing `pyaudio`, try this first:
+```
+pip install pipwin
+pipwin install pyaudio
+```
