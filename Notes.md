@@ -68,7 +68,7 @@ note_three.set_rhythmic_value([3, 'half'])
 ```
 We see here that setting the rhythmic duration of a tuplet only sets it for _one_ note, so ensure that your program will create the proper amount of notes in proportion to the size of the tuplet.
 
-And, if you attempt to set the rhythm to an invalid value or express the parts of the tuplet in the wrong order, comPoYse will throw a `ValueNotValidRhythmicValue` exception.
+If you attempt to set the rhythm to an invalid value or express the parts of the tuplet in the wrong order, comPoYse will throw a `ValueNotValidRhythmicValue` exception.
 
 # Rests
 There are times when we might want something to not play. The `Rest` object is simply a reduced version of the `Note` object - they share all the methods relating to rhythmic values. Here's how to make a rest:
