@@ -2,7 +2,7 @@
 
 [What is this library and who is it for?](https://github.com/charlies-world/ComPoYse/wiki/What-is-this-and-who-is-it-for%3F)
 
-[Installation](https://github.com/charlies-world/ComPoYse/wiki/Installation)
+[Installation (and importing)](https://github.com/charlies-world/ComPoYse/wiki/Installation)
 
 [Planned Features](https://github.com/charlies-world/ComPoYse/wiki/Planned-Features)
 
