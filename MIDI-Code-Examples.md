@@ -42,12 +42,22 @@ MIDIDataFileWriter(composition, fileName='passage_in_eb')
 # Transcribe the pictured musical passage
 ![pictured is the first 5 bars of Mozart Symphony 40](https://i.ibb.co/syMk45Q/mozart.jpg)
 ```
+from compoyse.midi.Note import Note
+from compoyse.midi.Rest import Rest
+from compoyse.midi.Measure import Measure
+from compoyse.midi.Voice import Voice
+from compoyse.midi.Section import Section
+from compoyse.midi.Composition import Composition
+from compoyse.midi.MIDIDataFileWriter import MIDIDataFileWriter
+
 velocity = 50
 
 voice = Voice()
 
 measure_one = Measure()
-measure_one.add_beat(Rest(['half', 'quarter']))
+rest = Rest()
+rest.set_rhythmic_value(['half','quarter'])
+measure_one.add_beat(rest)
 measure_one.add_beat(Note(velocity, 'Eb', 5, ['eighth']))
 measure_one.add_beat(Note(velocity, 'D', 5, ['eighth']))
 voice.add_measure(measure_one)
@@ -64,7 +74,9 @@ voice.add_measure(measure_two)
 measure_three = Measure()
 measure_three.add_beat(Note(velocity, 'D', 5, ['quarter']))
 measure_three.add_beat(Note(velocity, 'Bb', 5, ['quarter']))
-measure_three.add_beat(Rest(['quarter']))
+rest = Rest()
+rest.set_rhythmic_value(['quarter'])
+measure_three.add_beat(rest)
 measure_three.add_beat(Note(velocity, 'Bb', 5, ['eighth']))
 measure_three.add_beat(Note(velocity, 'A', 5, ['eighth']))
 voice.add_measure(measure_three)
@@ -72,7 +84,7 @@ voice.add_measure(measure_three)
 measure_four = Measure()
 measure_four.add_beat(Note(velocity, 'G', 5, ['quarter']))
 measure_four.add_beat(Note(velocity, 'G', 5, ['eighth']))
-measure_four.add_beat(Note(velocity, 'F, 5, ['eighth']))
+measure_four.add_beat(Note(velocity, 'F', 5, ['eighth']))
 measure_four.add_beat(Note(velocity, 'Eb', 5, ['quarter']))
 measure_four.add_beat(Note(velocity, 'Eb', 5, ['eighth']))
 measure_four.add_beat(Note(velocity, 'D', 5, ['eighth']))
@@ -85,12 +97,12 @@ voice.add_measure(measure_five)
 
 section = Section()
 section.add_voice(voice)
-section.set_quarter_note_bpm(140)
+section.set_quarter_note_bpm(240)
 
 composition = Composition()
 composition.add_section(section)
 
-MIDIDataFileWriter(composition, file_name='i_heart_mozart')
+MIDIDataFileWriter(composition, fileName='i_heart_mozart')
 ```
 
 # Transpose a composition up an octave
