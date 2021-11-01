@@ -3,6 +3,12 @@ Here you will find specific code examples to see how you might use comPoYse to c
 # Generating a short passage of quarter and eighth notes from a scale
 ```
 import random
+from compoyse.midi.Note import Note
+from compoyse.midi.Measure import Measure
+from compoyse.midi.Voice import Voice
+from compoyse.midi.Section import Section
+from compoyse.midi.Composition import Composition
+from compoyse.midi.MIDIDataFileWriter import MIDIDataFileWriter
 
 number_of_notes = 32
 scale = ['Eb', 'F', 'G', 'Ab', 'Bb', 'C', 'D']
@@ -16,7 +22,7 @@ measure = Measure()
 for i in range(0, number_of_notes):
     new_note = Note()
     new_note.set_letter(scale[random.randrange(0, len(scale))])
-    new_note.set_octave(random.randrange(lowest_octave_range, highest_octave_range)
+    new_note.set_octave(random.randrange(lowest_octave_range, highest_octave_range))
     new_note.set_rhythmic_value(rhythms[random.randrange(0, len(rhythms))])
     new_note.set_velocity(velocity)
 
@@ -30,7 +36,7 @@ section.set_quarter_note_bpm(120)
 composition = Composition()
 composition.add_section(section)
 
-MIDIDataFileWriter(composition, file_name='passage_in_eb')
+MIDIDataFileWriter(composition, fileName='passage_in_eb')
 ```
 
 # Transcribe the pictured musical passage
