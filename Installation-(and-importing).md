@@ -15,6 +15,7 @@ pipwin install pyaudio
 A future update will hopefully streamline this into one import statement, but for now to make sure you have everything in comPoYse available in your project, copy and paste the following code:
 ```
 from compoyse.midi.Note import Note
+from compoyse.midi.Rest import Rest
 from compoyse.midi.Measure import Measure
 from compoyse.midi.Voice import Voice
 from compoyse.midi.Section import Section
