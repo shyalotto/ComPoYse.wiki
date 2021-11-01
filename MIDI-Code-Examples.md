@@ -115,7 +115,8 @@ for i in range(0, composition.get_number_of_sections()):
         current_voice = current_section.get_voice_at_index(j)
         for k in range(0, current_voice.get_number_of_measures()):
             current_measure = current_voice.get_measure_at_index(k)
-            for m in range(0, current_measure.get_number_of_notes()):
-                current_note = current_measure.get_note_at_index(m)
-                current_note.alter_octave(1) # transpose up one octave
+            for m in range(0, current_measure.get_number_of_beats()):
+                current_beat = current_measure.get_beat_at_index(m)
+                if current_beat._is_note(): # rests are unaffected
+                    current_beat.alter_octave(1) # transpose up one octave
 ```
