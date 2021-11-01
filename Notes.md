@@ -27,7 +27,7 @@ We are now storing a C4 note with a loudness of 70 and and rhythmic duration equ
 ```
 print(new_note.get_letter()) # 'C'
 print(new_note.get_octave()) # 4
-print(new_note.get_velocity()) # 69
+print(new_note.get_velocity()) # 70
 print(new_note.get_rhythmic_value()) # ['quarter']
 ```
 
