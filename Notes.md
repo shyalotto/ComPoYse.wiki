@@ -23,7 +23,7 @@ new_note.set_velocity(70)
 new_note.set_rhythmic_value(['quarter'])
 ```
 
-We are now storing a C4 note with a loudness of 69 and and rhythmic duration equal to that of a quarter note. Each of these setters have associated getters, and can be used like so:
+We are now storing a C4 note with a loudness of 70 and and rhythmic duration equal to that of a quarter note. Each of these setters have associated getters, and can be used like so:
 ```
 print(new_note.get_letter()) # 'C'
 print(new_note.get_octave()) # 4
