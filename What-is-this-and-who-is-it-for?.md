@@ -1,4 +1,4 @@
-This library is for generative music composition - intended to be easy and intuitive to use, with a small set of features but wide applications. With it you can either create complete compositions represented as MIDI data, or play audio files (.wav) in different ways for a live setting. 
+This library is for generative music composition - intended to be intuitive to use, with a small set of features but wide applications. With it you can either create complete compositions represented as MIDI data, or play audio files (.wav) in different ways for a live setting. 
 
 It is designed to be usable no matter your level of programming or musical knowledge, but I assume that the user is comfortable with Python, object oriented structures, and music notation when designing features and writing tutorials.
 
