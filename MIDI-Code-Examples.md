@@ -10,6 +10,16 @@ from compoyse.midi.Section import Section
 from compoyse.midi.Composition import Composition
 from compoyse.midi.MIDIDataFileWriter import MIDIDataFileWriter
 
+def generate_new_note():
+    new_note = Note()
+    new_note.set_letter(scale[random.randrange(0, len(scale))])
+    new_note.set_octave(random.randrange(lowest_octave_range, highest_octave_range))
+    new_note.set_rhythmic_value(rhythms[random.randrange(0, len(rhythms))])
+    new_note.set_velocity(velocity)
+    return new_note
+
+composition = Composition()
+number_of_voices = 4
 number_of_notes = 32
 scale = ['Eb', 'F', 'G', 'Ab', 'Bb', 'C', 'D']
 lowest_octave_range = 4
@@ -17,26 +27,31 @@ highest_octave_range = 6
 rhythms = [['eighth'], ['quarter']]
 velocity = 100
 
+first_section = Section()
+solo_voice = Voice()
 measure = Measure()
+for each in range(number_of_notes):
+    measure.add_beat(generate_new_note())
+solo_voice.add_measure(measure)
+first_section.add_voice(solo_voice)
+first_section.set_quarter_note_bpm(120)
+composition.add_section(first_section)
 
-for i in range(0, number_of_notes):
-    new_note = Note()
-    new_note.set_letter(scale[random.randrange(0, len(scale))])
-    new_note.set_octave(random.randrange(lowest_octave_range, highest_octave_range))
-    new_note.set_rhythmic_value(rhythms[random.randrange(0, len(rhythms))])
-    new_note.set_velocity(velocity)
+second_section = Section()
+for each in range(number_of_voices):
+    new_voice = Voice()
+    new_measure = Measure()
+    for i in range(0, number_of_notes * 2):
+        new_measure.add_beat(generate_new_note())
+    new_voice.add_measure(new_measure)
+    second_section.add_voice(new_voice)
+second_section.set_quarter_note_bpm(240)
+composition.add_section(second_section)
 
-    measure.add_beat(new_note)
-
-voice = Voice()
-voice.add_measure(measure)
-section = Section()
-section.add_voice(voice)
-section.set_quarter_note_bpm(120)
-composition = Composition()
-composition.add_section(section)
-
-MIDIDataFileWriter(composition, fileName='passage_in_eb')
+# if we left "put_voices_in_same_track" as True,
+# we would get an error,
+# because each of our sections have a different amount of voices
+MIDIDataFileWriter(composition, put_voices_in_same_track=False, fileName='passage_in_eb')
 ```
 
 # Transcribe the pictured musical passage
