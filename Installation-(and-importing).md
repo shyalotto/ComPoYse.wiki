@@ -6,10 +6,15 @@ pretty_midi
 pyaudio
 pydub
 ```
-if you get an error installing `pyaudio`, try this:
+if you get an error installing `pyaudio`, try this first, and then try install compose again:
 ```
+Windows
 pip install pipwin
 pipwin install pyaudio
+
+Mac
+brew install portaudio 
+pip install pyaudio
 ```
 ***
 A future update will hopefully streamline this into one import statement, but for now to make sure you have everything in comPoYse available in your project, copy and paste the following code:
